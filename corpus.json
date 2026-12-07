@@ -1,0 +1,11 @@
+{
+  "path": "honduras/national/caselaw",
+  "name": "Honduras: case law",
+  "language": "es",
+  "kind": "judgments",
+  "history": "decided",
+  "in_force_trailer": "Decided",
+  "corpus": "hn/national/caselaw",
+  "coverage": "87 decisions of the Corte Suprema de Justicia de Honduras (certified copies the Poder Judicial published), one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
